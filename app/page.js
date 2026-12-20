@@ -52,11 +52,11 @@ const CLIENT_CONFIG = {
   logoInitials: "AM",
   // TODO: yahan client ka asli Google write-review link / Place ID replace kar sakte hain
   googleReviewUrl:
-    "https://search.google.com/local/writereview?placeid=REPLACE_WITH_CLIENT_PLACE_ID",
+    "https://search.google.com/local/writereview?placeid=ChIJqZ44MBrEdjkRgnce11LF-P8",
   mapsDirectionUrl:
     "https://www.google.com/maps/dir/?api=1&destination=AM+Car+House+City+Center+Bridge+Gwalior+Madhya+Pradesh+474002",
   // 8 Quick Actions (4 upar: Call, WhatsApp, Save Contact, Directions | niche active social links)
-  instagramUrl: "",
+  instagramUrl: "https://www.instagram.com/am_carhouse?avpt=MWIzZG1zZzV1dWw1cQ==",
   facebookUrl: "",
   websiteUrl: "",
   googlePageUrl:
